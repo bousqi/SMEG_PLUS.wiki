@@ -15,8 +15,13 @@ Here is a list of USB devices supported by SMEG+ Unit.
 <br> PID must be a mask to support alle generations of iPods
 
 * **CDC_EEM**
+* **CDC_ACM**
 
 ***
 
 Functions to attach to a USB device, helps to retrieve previous VID PID
+* `usrRoot`, all USB init are done at the end of this function
+  * `usrUsb2Serial3GInit`
+  * `usrUsbLinksysWusb54EndInit`
+  * `usb2CdcInit`
 * `usbdDynamicAttachRegister`
