@@ -18,6 +18,7 @@ Here is a list of USB devices supported by SMEG+ Unit.
 * **CDC_ACM**
 _still looking for VID PID check_
 
+And here the list of VID/PIDs known in Linux kernel : [USB.IDs](http://www.linux-usb.org/usb.ids)
 ***
 
 Functions to attach to a USB device, helps to retrieve previous VID PID
