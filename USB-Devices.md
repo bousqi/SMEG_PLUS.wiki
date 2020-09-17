@@ -16,6 +16,7 @@ Here is a list of USB devices supported by SMEG+ Unit.
 
 * **CDC_EEM**
 * **CDC_ACM**
+_still looking for VID PID check_
 
 ***
 
@@ -23,5 +24,5 @@ Functions to attach to a USB device, helps to retrieve previous VID PID
 * `usrRoot`, all USB init are done at the end of this function
   * `usrUsb2Serial3GInit`
   * `usrUsbLinksysWusb54EndInit`
-  * `usb2CdcInit`
+  * `usb2CdcInit`<br> This function register two USB classes on ACM and EEM. Each class has callbacks to add/remove a device.
 * `usbdDynamicAttachRegister`
