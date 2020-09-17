@@ -1,7 +1,13 @@
 Here is a list of USB devices supported by SMEG+ Unit.
 
-* Serial 3G keys, refer to `void usb2Serial3GInit(int param_1)`
+* Serial 3G keys, refer to `usb2Serial3GInit`
   * _Device Name : VID/PID_
   * Huawei SFR USB 3G Modem : `12D1h/1001h`
   * Huawei USB 3G Modem : `12D1h/1003h`
+
+* Wifi, refer to `usbLinksysWusb54EndInit`
+  * WUSB54GC v1 802.11g Adapter [Ralink RT73] : `13B1h/0020h`
+  * AirPlus G DWL-G122 Wireless Adapter(rev.C1) [Ralink RT2571W] : `07D1h/3C03h`
+  * DWA-110 Wireless G Adapter(rev.A1) [Ralink RT2571W] : `07D1h/3C07h`
+
 * CDC EEM
